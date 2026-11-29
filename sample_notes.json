@@ -1,0 +1,14 @@
+[
+  {
+    "note_id": "sample_001",
+    "text": "Patient is a 58-year-old male with a history of type 2 diabetes mellitus and hypertension. He presents with worsening chest pain and shortness of breath for 3 days. Current medications include metformin 1000mg BID and lisinopril 10mg daily. Laboratory results show HbA1c 9.2%, fasting glucose 210 mg/dL, and BMP within normal limits. EKG shows normal sinus rhythm. CT chest was ordered to rule out pulmonary embolism."
+  },
+  {
+    "note_id": "sample_002",
+    "text": "This is a 7-year-old female with known epilepsy, currently on levetiracetam 500mg BID. She presented to the ED following a breakthrough generalized tonic-clonic seizure lasting approximately 2 minutes. Post-ictal state resolved within 30 minutes. EEG performed last month showed focal epileptiform discharges in the right temporal region. MRI brain without contrast was unremarkable. Neurology follow-up in 2 weeks."
+  },
+  {
+    "note_id": "sample_003",
+    "text": "Patient is a 45-year-old female presenting for follow-up of glioblastoma multiforme diagnosed 6 months ago. She completed temozolomide chemotherapy and radiation therapy. MRI brain with contrast shows stable disease with no evidence of progression. She continues to have mild headaches managed with ibuprofen 400mg PRN. Karnofsky score 80. Next MRI in 8 weeks."
+  }
+]
